@@ -1,0 +1,7 @@
+node_modules/
+*storybook.log
+vite.config.*.timestamp*
+storybook-static
+.vitest-preview
+coverage/
+dist/

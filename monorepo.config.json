@@ -1,0 +1,13 @@
+{
+  "scope": "@monorepo",
+  "replaceablePackages": {
+    "react-embed": {
+      "localPath": "packages/react-embed",
+      "workspaceName": "@monorepo/react-embed",
+      "externalName": "@dvegap95/react-embed",
+      "externalVersion": "^0.1.0",
+      "repository": "https://github.com/dvegap95/react-embed",
+      "description": "Web component base class for embedding React apps. Vendored locally; published from https://github.com/dvegap95/react-embed"
+    }
+  }
+}
